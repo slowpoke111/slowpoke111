@@ -12,5 +12,5 @@ My GitHub stats:
 </picture>
 
 ## Random quote of the hour
-> “One man’s poor software is another man’s full-time job.” — Jessica Gaston
+> “The only difference between a problem and a feature is whether or not the programmer knows about it.” — Unknown
 
