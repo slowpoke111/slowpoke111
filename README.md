@@ -12,5 +12,5 @@ My GitHub stats:
 </picture>
 
 ## Random quote of the hour
-> "Encryption works. Properly implemented strong crypto systems are one of the few things you can rely on." — Edward Snowden
+> “If at first you don’t succeed; call it version 1.0.” — Unknown
 
