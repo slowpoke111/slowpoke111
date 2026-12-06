@@ -12,5 +12,5 @@ My GitHub stats:
 </picture>
 
 ## Random quote of the hour
-> "The more people working on a project, the longer it takes to finish." — Fred Brooks
+> "Vision tracking: turning ‘it works on my machine’ into ‘why is it not working on the field?’" — Unknown
 
