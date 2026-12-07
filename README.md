@@ -12,5 +12,5 @@ My GitHub stats:
 </picture>
 
 ## Random quote of the hour
-> "Vision tracking: turning ‘it works on my machine’ into ‘why is it not working on the field?’" — Unknown
+> "The closer the deadline, the longer it takes to finish." — Unknown
 
