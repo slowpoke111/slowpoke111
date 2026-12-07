@@ -12,5 +12,5 @@ My GitHub stats:
 </picture>
 
 ## Random quote of the hour
-> "The closer the deadline, the longer it takes to finish." — Unknown
+> “The best way to get a project finished faster is to give it to the wrong programmer.” —– Unknown
 
