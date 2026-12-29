@@ -12,5 +12,5 @@ My GitHub stats:
 </picture>
 
 ## Random quote of the hour
-> "The closer the deadline, the longer it takes to finish." — Unknown
+> "Encryption works. Properly implemented strong crypto systems are one of the few things you can rely on." — Edward Snowden
 
