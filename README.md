@@ -12,5 +12,5 @@ My GitHub stats:
 </picture>
 
 ## Random quote of the hour
-> “Machine learning is fun until you realise you’re just automating your own biases.” — Unknown
+> “The first 30 minutes of any USACO problem are spent deciphering the input format.” — Unknown
 
